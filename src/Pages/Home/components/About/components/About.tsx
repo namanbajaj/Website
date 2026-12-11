@@ -8,7 +8,7 @@ export default function About(){
   return (
     <section id='about'>
       <ScrollAnimation animateIn="animate__animated animate__fadeInLeft" duration={1.5} animateOnce={true}>
-        <div className='about__me__header'>
+        <div className='section-header'>
           <h1>
             About Me
           </h1>

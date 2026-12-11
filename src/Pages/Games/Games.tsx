@@ -15,7 +15,7 @@ export default function Games() {
       <Header />
       <section id='games'>
         <Languages />
-        <div className='gap'></div>
+        <div className='games-gap'></div>
         <Portfolio />
         <Footer />
       </section >

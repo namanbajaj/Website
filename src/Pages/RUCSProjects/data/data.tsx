@@ -33,7 +33,7 @@ export const data: ProjectModel[] = [
     id: 19,
     image: AIFP,
     title: 'Face and Digit Classification',
-    icons: <div className='icon_under'>
+    icons: <div className='portfolio-icons'>
       <SiPython size={iconSize} /> &nbsp;&nbsp;  &nbsp;&nbsp;
     </div>,
     text: [
@@ -50,7 +50,7 @@ export const data: ProjectModel[] = [
     id: 18,
     image: AIAss1,
     title: 'A* Pathfinding Visualizer',
-    icons: <div className='icon_under'>
+    icons: <div className='portfolio-icons'>
       <SiPython size={iconSize} /> &nbsp;&nbsp;  &nbsp;&nbsp;
     </div>,
     text: [
@@ -70,7 +70,7 @@ export const data: ProjectModel[] = [
     id: 17,
     image: FS,
     title: 'File System using FUSE',
-    icons: <div className='icon_under'>
+    icons: <div className='portfolio-icons'>
       <SiC size={iconSize} /> &nbsp;&nbsp;  &nbsp;&nbsp;
       <SiLinux size={iconSize} /> &nbsp;&nbsp;  &nbsp;&nbsp;
     </div>,
@@ -91,7 +91,7 @@ export const data: ProjectModel[] = [
     id: 16,
     image: Memory,
     title: 'User-level Memory Management',
-    icons: <div className='icon_under'>
+    icons: <div className='portfolio-icons'>
       <SiC size={iconSize} /> &nbsp;&nbsp;  &nbsp;&nbsp;
       <SiLinux size={iconSize} /> &nbsp;&nbsp;  &nbsp;&nbsp;
     </div>,
@@ -111,7 +111,7 @@ export const data: ProjectModel[] = [
     id: 15,
     image: Threads,
     title: 'User-level Thread Library and Scheduler',
-    icons: <div className='icon_under'>
+    icons: <div className='portfolio-icons'>
       <SiC size={iconSize} /> &nbsp;&nbsp;  &nbsp;&nbsp;
       <SiLinux size={iconSize} /> &nbsp;&nbsp;  &nbsp;&nbsp;
     </div>,
@@ -132,7 +132,7 @@ export const data: ProjectModel[] = [
     id: 12,
     image: PrologInterpreter,
     title: 'Prolog Interpreter',
-    icons: <div className='icon_under'>
+    icons: <div className='portfolio-icons'>
       <DiProlog size={iconSize} /> &nbsp;&nbsp;  &nbsp;&nbsp;
       <SiPython size={iconSize} /> &nbsp;&nbsp;  &nbsp;&nbsp;
     </div>,
@@ -152,7 +152,7 @@ export const data: ProjectModel[] = [
     id: 10,
     image: CTerminalPhoto,
     title: 'Custom Shell',
-    icons: <div className='icon_under'>
+    icons: <div className='portfolio-icons'>
       <SiC size={iconSize} /> &nbsp;&nbsp;  &nbsp;&nbsp;
     </div>,
     github: 'https://github.com/namanbajaj/CS214/tree/main/hw3',
@@ -172,7 +172,7 @@ export const data: ProjectModel[] = [
     id: 7,
     image: UniversityPhoto,
     title: 'University Registration System',
-    icons: <div className='icon_under'>
+    icons: <div className='portfolio-icons'>
       <DiJava size={iconSize} /> &nbsp;&nbsp; &nbsp;&nbsp;
       <SiMysql size={iconSize} /> &nbsp;&nbsp;  &nbsp;&nbsp;
       <SiHtml5 size={iconSize} /> &nbsp;&nbsp; &nbsp;&nbsp;
@@ -200,7 +200,7 @@ export const data: ProjectModel[] = [
     id: 2,
     image: PhotosAndroidPhoto,
     title: 'Photos Library (Android)',
-    icons: <div className='icon_under'>
+    icons: <div className='portfolio-icons'>
       <DiJava size={iconSize} /> &nbsp;&nbsp;  &nbsp;&nbsp;
       <SiAndroid size={iconSize} /> &nbsp;&nbsp; &nbsp;&nbsp;
       <SiAndroidstudio size={iconSize} /> &nbsp;&nbsp;  &nbsp;&nbsp;
@@ -227,7 +227,7 @@ export const data: ProjectModel[] = [
     id: 3,
     image: PhotosDesktopPhoto,
     title: 'Photos Library (Desktop)',
-    icons: <div className='icon_under'>
+    icons: <div className='portfolio-icons'>
       <DiJava size={iconSize} />&nbsp;&nbsp; &nbsp;&nbsp;
       <Icons name='javafx' size={iconSize} /> &nbsp;&nbsp; &nbsp;&nbsp;
       <Icons name='xml' size={iconSize} /> &nbsp;&nbsp; &nbsp;&nbsp;
@@ -254,7 +254,7 @@ export const data: ProjectModel[] = [
     id: 4,
     image: ChessPhoto,
     title: 'ASCII Chess',
-    icons: <div className='icon_under'>
+    icons: <div className='portfolio-icons'>
       <DiJava size={iconSize} /> &nbsp;&nbsp;  &nbsp;&nbsp;
     </div>,
     github: 'https://github.com/namanbajaj/Chess',
@@ -274,7 +274,7 @@ export const data: ProjectModel[] = [
     id: 5,
     image: SongLibraryPhoto,
     title: 'Song Library',
-    icons: <div className='icon_under'>
+    icons: <div className='portfolio-icons'>
       <DiJava size={iconSize} /> &nbsp;&nbsp;  &nbsp;&nbsp;
       <Icons name='javafx' size={iconSize} /> &nbsp;&nbsp; &nbsp;&nbsp;
       <Icons name='scenebuilder' size={iconSize} /> &nbsp;&nbsp;  &nbsp;&nbsp;

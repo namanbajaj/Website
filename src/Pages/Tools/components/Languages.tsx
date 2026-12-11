@@ -2,7 +2,6 @@ import React from 'react';
 import { useEffect, useState } from 'react'
 
 import '../css/languages.css'
-import '../../Home/components/About/css/about.css'
 
 import { languages } from '../data/languages';
 import { frontend } from '../data/frontend'
@@ -74,6 +73,15 @@ export default function Languages() {
     design: false,
     editors: false
   });
+
+  const [flippedCards, setFlippedCards] = useState<Record<string, boolean>>({});
+
+  const setCardFlipped = (key: string, flipped: boolean) => {
+    setFlippedCards((prev) => ({
+      ...prev,
+      [key]: flipped,
+    }));
+  };
 
   const toggleBoolean = (key: string) => {
     setBooleanState((prevState) => ({
@@ -165,44 +173,38 @@ export default function Languages() {
     <>
       <Header />
       <section id='Languages'>
-        <div className='l_t_header'>
+        <div className='section-header'>
           <h1 {...handlers()}>
             Languages and Technologies
           </h1>
         </div>
-        <div className='languages'>
+        <div className='tools-grid'>
           {
             categories.map((category) => {
               const notableItemsCount = category.data.filter(item => item.isNotable).length
               const totalItemsCount = category.data.length
+              const isFlipped = !!flippedCards[category.key]
               return (
-                <div className='category' key={category.id}>
-                  <div className='category_inner'>
-                    <div className='category_front'>
+                <div className='surface-card tool-category' key={category.id}>
+                  <div className={'tool-category-inner' + (isFlipped ? ' is-flipped' : '')}>
+                    <div className='tool-category-front'>
                       <h2>{category.name}</h2>
-                      <div className='content'>
+                      <div className='tools-content'>
                         {
                           category.data.map(({ id, icon, technology, experience, isNotable, info }) => {
                             const isVisible = booleanState[category.key] || isNotable
                             return (isVisible) ? (
-                              <article
-                                key={id}
-                                className='details'
-                              >
-                                <div className='language_item' onClick={() => {
+                              <article key={id}>
+                                <div onClick={() => {
                                   if (info) {
-                                    (document
-                                      .getElementsByClassName('category')[category.id - 1]
-                                      .firstChild as HTMLElement)
-                                      .classList
-                                      .add('rotate_transform')
+                                    setCardFlipped(category.key, true)
+                                    setCategoryNotes(category.key, { name: technology, notes: info })
                                   }
-                                  setCategoryNotes(categories[category.id - 1].key, { name: technology, notes: info })
                                 }}>
                                   <h3>
                                     {icon}&nbsp;{technology}
                                   </h3>
-                                  <div className={'experience_info_container' + (info ? ' set_cursor_click' : '')}>
+                                  <div className={'tool-experience-row' + (info ? ' clickable' : '')}>
                                     {info && <IoInformationCircleOutline />}
                                     <h5 className='text-light'>
                                       {info && "Learn more"}
@@ -219,25 +221,25 @@ export default function Languages() {
                       </div>
                       {
                         notableItemsCount !== totalItemsCount && (
-                          <a className='btn r_btn see_more_tech' onClick={() => toggleBoolean(category.key)}>
+                          <a className='btn see-more-btn' onClick={() => toggleBoolean(category.key)}>
                             {booleanState[category.key] ? 'See Less' : 'See More'}
                           </a>
                         )}
                     </div>
-                    <div className='category_back'>
-                      <h2>{notes[categories[category.id - 1].key].name}</h2>
-                      <div className='note_grid'>
+                    <div className='tool-category-back'>
+                      <h2>{notes[category.key].name}</h2>
+                      <div className='tool-notes-grid'>
                         {
-                          notes[categories[category.id - 1].key].notes?.map((note, index) => {
+                          notes[category.key].notes?.map((note, index) => {
                             if (
-                              index === notes[categories[category.id - 1].key].notes.length - 1 &&
+                              index === notes[category.key].notes.length - 1 &&
                               note.includes('Experience:')
                             ) {
                               const monthYearExp = note.split(': ')[1]
                               const expDate = new Date(monthYearExp.split('-').reverse().join('-') + '-01').getTime()
                               note = 'Experience: ' + parseInt((((new Date()).getTime() - (expDate)) / 31556952000).toString()) + ' years'
                             }
-                            return <div>
+                            return <div key={index}>
                               <h3>
                                 {note}
                               </h3>
@@ -245,9 +247,7 @@ export default function Languages() {
                           })
                         }
                       </div>
-                      <a className='btn' onClick={() => {
-                        (document.getElementsByClassName('category')[category.id - 1].firstChild as HTMLElement).classList.remove('rotate_transform')
-                      }}>
+                      <a className='btn' onClick={() => setCardFlipped(category.key, false)}>
                         Go back
                       </a>
                     </div>

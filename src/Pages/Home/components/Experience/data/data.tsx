@@ -18,10 +18,10 @@ export const data: ExperienceCardItem[] = [
     date: 'January 2026 - August 2026',
     icon: 'prudential',
     description:
-      <ul className='r_list'>
+      <ul className='experience-list'>
         <li>Full stack and infrastructure engineer</li>
         <li>Current development:
-          <ul className='r_list'>
+          <ul className='experience-list'>
             <li>Implemented an automated VPC CIDR reconciliation and alerting pipeline integrating Infoblox IPAM, Wiz API, AWS Lambda, EventBridge, and S3 to generate monthly reports and send automated MS Teams notifications</li>
             <li>Automated infrastructure decommissioning by writing Python scripts to programmatically delete ~10,000 legacy CodePipeline stacks and building custom AWS Nuke Lambda functions for regional cleanup</li>
             <li>Added a redeployment retry feature to the PruCloud Console UI (React, FastAPI) after conducting architectural deep dives into AWS Step Functions, Lambda, and DynamoDB execution flows</li>
@@ -33,7 +33,7 @@ export const data: ExperienceCardItem[] = [
           </ul>
         </li>
         <li>Technologies used:
-          <ul className='r_list'>
+          <ul className='experience-list'>
             <li>AWS (CloudFormation, Lambda, Step Functions, DynamoDB, EventBridge, CodePipeline, CodeBuild, S3, SNS, CloudWatch, Route 53, IAM)</li>
             <li>Python (boto3, FastAPI, requests, ipaddress)</li>
             <li>React (TypeScript, CSS, HTML)</li>
@@ -52,10 +52,10 @@ export const data: ExperienceCardItem[] = [
     date: 'July 2025 - January 2026',
     icon: 'prudential',
     description:
-      <ul className='r_list'>
+      <ul className='experience-list'>
         <li>Platform Engineer, worked as a Salesforce Developer and Quality Engineer</li>
         <li>Development Work:
-          <ul className="r_list">
+          <ul className="experience-list">
             <li>Implemented automatic ADA issue detection tool (ANDI - developed by SSA) and implemented it into our automated testing suite to allow developers to allow developers to test for ADA issues without reaching out to external team</li>
             <li>Created Batch Apex Class that pulled data from Salesforce and made callout to external API to update stale data in external AWS database</li>
             <li>Integrated Agentforce AI with the Genesys Live Chat window using Lightning Messaging Service (LMS), allowing AI responses to be displayed directly to agents</li>
@@ -67,7 +67,7 @@ export const data: ExperienceCardItem[] = [
           </ul>
         </li>
         <li>Technologies used:
-          <ul className="r_list">
+          <ul className="experience-list">
             <li>Apex (Batch Apex, Triggers, SOQL, REST/SOAP, Unit Testing)</li>
             <li>OmniStudio (OmniScripts, FlexCards, Integration Procedures, Data Mappers)</li>
             <li>Salesforce Frontend (LWC, Aura Components, Visualforce, LMS)</li>
@@ -88,10 +88,10 @@ export const data: ExperienceCardItem[] = [
     date: 'July 2024 - July 2025',
     icon: 'prudential',
     description:
-      <ul className='r_list'>
+      <ul className='experience-list'>
         <li>Full stack developer, worked on internal tool ETL used by Prudential business teams</li>
         <li>Development Work:
-          <ul className='r_list'>
+          <ul className='experience-list'>
             <li>Created microservices in Java (Spring Boot) and Python (FastAPI & Flask)</li>
             <li>Added functionality and features to Angular application</li>
             <li>Worked in AWS to enable new features and functionality</li>
@@ -99,7 +99,7 @@ export const data: ExperienceCardItem[] = [
           </ul>
         </li>
         <li>Technologies used:
-          <ul className='r_list'>
+          <ul className='experience-list'>
             <li>Java (Spring Boot, Gradle, Multithreading)</li>
             <li>Python (psycopg2, Pytest, FastAPI, Uvicorn, boto3, Flask, Streamlit)</li>
             <li>Angular (Typescript, HTML, SCSS, Jasmine/Karma)</li>
@@ -119,30 +119,30 @@ export const data: ExperienceCardItem[] = [
     date: 'Jan 2023 - May 2024',
     description:
       <div>
-        <div className='session_name'>Spring 2024 Session</div>
-        <div className='line' />
-        <ul className='r_list'>
+        <div className='experience-session'>Spring 2024 Session</div>
+        <div className='experience-divider' />
+        <ul className='experience-list'>
           <li>Grading for 1 class of 01:640:244 - Differential Equations for Engineering and Physics</li>
           <li>Grading homework for 70+ students</li>
         </ul>
         <br />
-        <div className='session_name'>Fall 2023 Session</div>
-        <div className='line' />
-        <ul className='r_list'>
+        <div className='experience-session'>Fall 2023 Session</div>
+        <div className='experience-divider' />
+        <ul className='experience-list'>
           <li>Grading for 2 classes of 01:640:252 - Elementary Differential Equations</li>
           <li>Grading homework for 90+ students</li>
         </ul>
         <br />
-        <div className='session_name'>Summer 2023 Session</div>
-        <div className='line' />
-        <ul className='r_list'>
+        <div className='experience-session'>Summer 2023 Session</div>
+        <div className='experience-divider' />
+        <ul className='experience-list'>
           <li>Graded for 1 class of 01:640:252 - Elementary Differential Equations</li>
           <li>Graded homework for 15+ students</li>
         </ul>
         <br />
-        <div className='session_name'>Spring 2023 Session</div>
-        <div className='line' />
-        <ul className='r_list'>
+        <div className='experience-session'>Spring 2023 Session</div>
+        <div className='experience-divider' />
+        <ul className='experience-list'>
           <li>Graded for 3 classes of 01:640:300 - Introduction to Mathematical Reasoning</li>
           <li>Graded homework for 50+ students</li>
         </ul>
@@ -156,7 +156,7 @@ export const data: ExperienceCardItem[] = [
     subtitle: 'Software Engineering Intern',
     date: 'Jun 2023 - Aug 2023',
     description:
-      <ul className="r_list">
+      <ul className="experience-list">
         <li>Worked as a front end software engineer on the Financial Wellness application</li>
         <li>Used programming tools and technologies such as Angular, Typescript, JavaScript, HTML/SCSS, NodeJS, Git, Adobe Experience Manager, and Karma</li>
         <li>Assisted with implementation of Adobe Launch Tag Management in Financial Wellness application to track user impressions and events with 80% more information and 60% more accuracy than previous tag manager</li>
@@ -175,7 +175,7 @@ export const data: ExperienceCardItem[] = [
     subtitle: 'Finance Intern',
     date: 'Jun 2021 - Aug 2021',
     description:
-      <ul className="r_list">
+      <ul className="experience-list">
         <li>Finance Intern on Dow Jones FSMR (Financial Systems and Management Reporting) Team</li>
         <li>Worked with SAP S/4 Hana ERP System including SAP Fiori, SAP GUI, BPC, and Microsoft Analysis for Office for Reporting</li>
         <li>Built automation model in Excel for detailed testing and validation of FX Impact at the line item level, involved pulling 25+ reports to build model</li>

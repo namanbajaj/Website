@@ -1,5 +1,5 @@
 import React from 'react'
-import '../css/portfolio.css'
+import '../../../Shared/styles/portfolio.css'
 
 import 'animate.css';
 
@@ -12,7 +12,7 @@ const Portfolio = () => {
     <>
       <Header />
       <section id='portfolio'>
-        <div className='portfolio_intro_text'>
+        <div className='section-header'>
           <h1>Personal Projects</h1>
         </div>
 

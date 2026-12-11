@@ -1,6 +1,6 @@
 import React, { ReactElement, useState } from "react";
 
-import "./class.css"
+import "../../../../Shared/styles/portfolio.css";
 import Popup from "reactjs-popup";
 import { AiOutlineInfoCircle } from "react-icons/ai";
 
@@ -47,24 +47,24 @@ export default function Class(props: ClassModel) {
     ${isEnd ? 'is-end' : ''}`;
 
   return (
-    <section id="ClassItem">
+    <section className="omscs-class">
       <>
-        <div className="class_intro"><h1>{props.className}</h1></div>
-        <div className="class_link">
+        <div className="section-header omscs-class-header"><h1>{props.className}</h1></div>
+        <div className="omscs-class-link">
           <a className="btn" href={props.url} target="_blank">Class Link</a>
         </div>
         <br />
         <br />
-        <div className="class_item_intro"><h3>Languages, Techs, & Tools</h3></div>
-        <div className="omscs_languages">
+        <div className="section-header omscs-sub-header"><h3>Languages, Techs, & Tools</h3></div>
+        <div className="omscs-languages">
           {
             props.techs.map((item) => {
               return (
-                <div className="omscs_tech_item">
-                  <div className="omscs_tech_item_icon">
+                <div className="omscs-tech-item">
+                  <div className="omscs-tech-icon">
                     {item.icon}
                   </div>
-                  <div className="omscs_tech_item_text">
+                  <div>
                     {item.tech}
                   </div>
                 </div>
@@ -73,8 +73,8 @@ export default function Class(props: ClassModel) {
           }
         </div>
         <br />
-        <div className="class_item_intro"><h3>Projects/Classwork</h3></div>
-        <div className={"omscs_portfolio_container " + maskClass}>
+        <div className="section-header omscs-sub-header"><h3>Projects/Classwork</h3></div>
+        <div className={"omscs-portfolio-container " + maskClass}>
           <Swiper
             spaceBetween={50}
             slidesPerView={1.5}
@@ -89,32 +89,32 @@ export default function Class(props: ClassModel) {
             {props.projects.map((item) => {
               return (
                 <SwiperSlide>
-                  <article className='omscs_portfolio_item'>
-                    <div className="omscs_portfolio__item-image">
+                  <article className='omscs-portfolio-item'>
+                    <div className="omscs-portfolio-image">
                       <img src={item.image} alt={item.title} />
                     </div>
-                    <div className="omscs_portfolio_cta_text">
-                      <h3 className='title_and_languages'>
-                        <div className='portfolio_item_title_text'>{item.title}</div>
+                    <div className="omscs-portfolio-body">
+                      <h3 className='portfolio-title-group'>
+                        <div>{item.title}</div>
                       </h3>
 
-                      <div className="portfolio__item-cta">
+                      <div className="portfolio-item-cta">
                         <Popup
-                          trigger={<a className="btn portfolio_btns"> <AiOutlineInfoCircle size={iconSize} /> </a>}
+                          trigger={<a className="btn portfolio-btn"> <AiOutlineInfoCircle size={iconSize} /> </a>}
                           modal
                         >
                           {
                             // @ts-ignore - issue with reactjs-popup library
                             close => (
                               <div>
-                                <div className='popup_background' onClick={
+                                <div className='popup-backdrop' onClick={
                                   () => {
                                     close()
                                   }
                                 }></div>
-                                <div className="pop_up_window animate__animated animate__zoomIn">
-                                  <div className="pop_up_header"> {item.title} </div>
-                                  <div className="pop_up_content">
+                                <div className="popup-window animate__animated animate__zoomIn">
+                                  <div className="popup-header"> {item.title} </div>
+                                  <div className="popup-body">
                                     <span>
                                       {
                                         item.text.map((item) => {
@@ -127,7 +127,7 @@ export default function Class(props: ClassModel) {
                                       }
                                     </span>
                                   </div>
-                                  <div className="pop_up_actions">
+                                  <div className="popup-actions">
                                     <a
                                       className="btn"
                                       onClick={() => {

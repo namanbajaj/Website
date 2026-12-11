@@ -18,7 +18,7 @@ export const data: ProjectModel[] = [
     id: 1,
     image: Snake,
     title: 'Snake Game',
-    icons: <div className='icon_under'>
+    icons: <div className='portfolio-icons'>
       <SiCplusplus size={iconSize} /> &nbsp;&nbsp;  &nbsp;&nbsp;
       <SiLinux size={iconSize} /> &nbsp;&nbsp;  &nbsp;&nbsp;
       <SiRaylib size={iconSize} /> &nbsp;&nbsp;  &nbsp;&nbsp;
@@ -46,7 +46,7 @@ export const data: ProjectModel[] = [
     id: 14,
     image: DiagPhoto,
     title: 'Infinite Running Game',
-    icons: <div className='icon_under'>
+    icons: <div className='portfolio-icons'>
       <SiUnity size={iconSize} /> &nbsp;&nbsp;  &nbsp;&nbsp;
       <SiCsharp size={iconSize} /> &nbsp;&nbsp;  &nbsp;&nbsp;
       <SiAndroid size={iconSize} /> &nbsp;&nbsp;  &nbsp;&nbsp;
@@ -70,7 +70,7 @@ export const data: ProjectModel[] = [
     id: 13,
     image: PongPhoto,
     title: 'Pong Clone',
-    icons: <div className='icon_under'>
+    icons: <div className='portfolio-icons'>
       <SiUnity size={iconSize} /> &nbsp;&nbsp;  &nbsp;&nbsp;
       <SiCsharp size={iconSize} /> &nbsp;&nbsp;  &nbsp;&nbsp;
       <SiWindows size={iconSize} /> &nbsp;&nbsp;  &nbsp;&nbsp;
@@ -103,7 +103,7 @@ export const data: ProjectModel[] = [
     id: 6,
     image: ColorGamePhoto,
     title: 'Color Game',
-    icons: <div className='icon_under'>
+    icons: <div className='portfolio-icons'>
       <SiKotlin size={iconSize} /> &nbsp;&nbsp; &nbsp;&nbsp;
       <SiAndroid size={iconSize} /> &nbsp;&nbsp;  &nbsp;&nbsp;
       <SiAndroidstudio size={iconSize} /> &nbsp;&nbsp;  &nbsp;&nbsp;

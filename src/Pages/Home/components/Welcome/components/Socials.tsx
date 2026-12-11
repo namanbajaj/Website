@@ -7,8 +7,8 @@ import { Link } from 'react-router-dom'
 
 export default function Socials() {
   return (
-    <div className='socials_grid'>
-      <div className='socials'>
+    <div className='welcome-socials-row'>
+      <div className='welcome-socials'>
         <a href="https://www.linkedin.com/in/namanbajaj" target="_blank" rel="noopener noreferrer">
           <BsLinkedin></BsLinkedin>
         </a>
@@ -16,12 +16,12 @@ export default function Socials() {
         ><BsGithub></BsGithub>
         </a>
       </div>
-      <div className='socials'>
+      <div className='welcome-socials'>
         <a href="https://play.google.com/store/apps/dev?id=5692626467682406083" target='_blank' rel="noopener noreferrer">
           <IoLogoGooglePlaystore></IoLogoGooglePlaystore>
         </a>
       </div>
-      <div className='socials'>
+      <div className='welcome-socials'>
         <a href="https://www.credly.com/users/naman-bajaj.87e15263" target='_blank' rel="noopener noreferrer">
           <FaAws></FaAws>
         </a>

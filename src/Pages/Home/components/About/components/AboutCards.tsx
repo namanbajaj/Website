@@ -4,7 +4,6 @@ import { cards_data } from '../data/CardsData'
 import { cd_data } from '../data/CurrentDevData'
 import { gi_data } from '../data/GenInfoData'
 
-import '../css/about.css'
 import ScrollAnimation from 'react-animate-on-scroll'
 
 function parseTagAndReturnHTML(item: string): ReactElement {
@@ -13,10 +12,10 @@ function parseTagAndReturnHTML(item: string): ReactElement {
 
 export default function AboutCards() {
   return (
-    <div className='cards_overview'>
+    <div className='about-overview'>
       <ScrollAnimation animateIn="animate__animated animate__fadeInRight" duration={1} animateOnce={true}>
-        <div className='about__me__geninfo'>
-          <div className='about_me_text_info'>
+        <div className='about-geninfo'>
+          <div>
             <h5>
               {gi_data.map((data, index) =>
               (
@@ -29,16 +28,16 @@ export default function AboutCards() {
             </h5>
           </div>
 
-          <div className='about_me_development'>
-            <h1 className='working_on'>
+          <div>
+            <h1 className='about-working-on'>
               Current Development:
             </h1>
-            <ul className='working_on_list'>
+            <ul className='about-working-on-list'>
               {cd_data.map((data) => {
                 return (
-                  <li className='main_list_item' key={data.key}>
+                  <li className='about-main-list-item' key={data.key}>
                     <h2>{data.main_bullet}</h2>
-                    <ul className='working_on_list'>
+                    <ul className='about-working-on-list'>
                       {data.sub_bullets && data.sub_bullets.map((item, index) => (
                         <li key={index}>
                           <h2>
@@ -55,20 +54,20 @@ export default function AboutCards() {
         </div>
       </ScrollAnimation >
 
-      <div className='info_cards'>
+      <div className='about-info-cards'>
         {cards_data.map((card) => {
           return (
             <ScrollAnimation animateIn="animate__animated animate__fadeInLeft" duration={1} animateOnce={true}>
-              <div className='card' key={card.key}>
+              <div className='surface-card about-card' key={card.key}>
                 <h2>{card.title}</h2>
-                <div className='content_cards'>
-                  <h3 className='logo center_text'>
+                <div className='about-card-content'>
+                  <h3 className='about-card-logo'>
                     {card.logo}
                   </h3>
 
-                  <h5 className='text-light center_text'>
+                  <h5 className='text-light about-card-text'>
                     {card.info.map((item, index) => (
-                      <div className='about_me_line_item' key={index}>
+                      <div className='about-line-item' key={index}>
                         {window.screen.width <= 1024 && card.info.length !== 1 && ((typeof (item) === "string" && '- ') || ('*'))}{
                           typeof (item) === "string" && item.includes('<') && item.includes('</') ? parseTagAndReturnHTML(item) : item
                         }

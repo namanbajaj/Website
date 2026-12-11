@@ -1,7 +1,7 @@
 import React from 'react'
 import { Link } from 'react-router-dom';
 
-import '../css/portfolio.css'
+import '../../../../../Shared/styles/portfolio.css'
 
 import { data } from '../data/data';
 import { SiGithub } from 'react-icons/si'
@@ -13,16 +13,16 @@ const iconSize = 25;
 const Portfolio = () => {
   return (
     <div>
-      <div className='portfolio_intro_text'>
+      <div className='section-header'>
         <h1>Games</h1>
       </div>
 
-      <div className='portfolio__container'>
+      <div className='portfolio-grid'>
         {
           data.map(({ id, image, icons, title, github, text, links }) => {
             return (
-              <article key={id} className='portfolio__item'>
-                <div className="portfolio__item-image">
+              <article key={id} className='surface-card portfolio-item'>
+                <div className="portfolio-item-image">
                   <Popup
                     trigger={<a href="#!"><img src={image} alt={title} /></a>}
                     modal
@@ -31,12 +31,12 @@ const Portfolio = () => {
                     {
                       // @ts-ignore - issue with reactjs-popup library
                       close => (
-                        <div className="pop_up_window animate__animated animate__zoomIn">
-                          <div className="pop_up_header"> {title} </div>
-                          <div className="pop_up_content">
+                        <div className="popup-window animate__animated animate__zoomIn">
+                          <div className="popup-header"> {title} </div>
+                          <div className="popup-body">
                             {<img src={image} alt={title} />}
                           </div>
-                          <div className="pop_up_actions">
+                          <div className="popup-actions">
                             <a
                               className="btn"
                               onClick={() => {
@@ -51,22 +51,22 @@ const Portfolio = () => {
                   </Popup>
                 </div>
                 <div>
-                  <h3 className='title_and_languages'>
-                    <div className='portfolio_item_title_text'>{title}</div>
+                  <h3 className='portfolio-title-group'>
+                    <div>{title}</div>
                     {icons}
                   </h3>
                 </div>
-                <div className="portfolio__item-cta">
+                <div className="portfolio-item-cta">
                   <Popup
-                    trigger={<a className="btn portfolio_btns"> <AiOutlineInfoCircle size={iconSize} /> </a>}
+                    trigger={<a className="btn portfolio-btn"> <AiOutlineInfoCircle size={iconSize} /> </a>}
                     modal
                   >
                     {
                       // @ts-ignore - issue with reactjs-popup library
                       close => (
-                        <div className="pop_up_window animate__animated animate__zoomIn">
-                          <div className="pop_up_header"> {title} </div>
-                          <div className="pop_up_content">
+                        <div className="popup-window animate__animated animate__zoomIn">
+                          <div className="popup-header"> {title} </div>
+                          <div className="popup-body">
                             <span>
                               {
                                 text.map((item) => {
@@ -79,7 +79,7 @@ const Portfolio = () => {
                               }
                             </span>
                           </div>
-                          <div className="pop_up_actions">
+                          <div className="popup-actions">
                             <a
                               className="btn"
                               onClick={() => {
@@ -95,7 +95,7 @@ const Portfolio = () => {
 
                   {github != null ?
                     (
-                      <a href={github} className='btn portfolio_btns' target='_blank'><SiGithub size={iconSize} /></a>
+                      <a href={github} className='btn portfolio-btn' target='_blank'><SiGithub size={iconSize} /></a>
                     ) : null
                   }
 
@@ -103,14 +103,14 @@ const Portfolio = () => {
                     links.map((link, index) => (
                       (link.value[0] === 'h' &&
                         <a
-                          href={link.value} className='btn old_button' target='_blank'
+                          href={link.value} className='btn portfolio-link-btn' target='_blank'
                           key={index}
                         >
                           {link.icon}
                         </a>)
                       ||
                       (link.value[0] === '/' &&
-                        <Link to={link.value} className='btn old_button' key={index}>
+                        <Link to={link.value} className='btn portfolio-link-btn' key={index}>
                           {link.icon}
                         </Link>
                       )

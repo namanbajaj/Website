@@ -3,7 +3,7 @@ import Resume from '../assets/Resume___Naman_Bajaj.pdf'
 
 export default function Links() {
   return (
-    <div className='links'>
+    <div className='welcome-links'>
       <a href={Resume} download className='btn'>
         Download Resume
       </a>

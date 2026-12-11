@@ -1,197 +1,134 @@
-/* General container header */
-.about__me__header {
-  margin-left: 5%;
-  height: fit-content;
-  position: relative;
-  margin-bottom: 3rem;
+.about-overview {
+  display: grid;
+  margin: 0 5% 5% 2.5%;
+  gap: 3rem;
 }
 
-.about__me__header::after {
-  content: " ";
-  position: absolute;
-  border-bottom: 10px solid white;
-  width: 50%;
-  height: 0.2rem;
-}
-
-/* Container for intro text and what I'm working on */
-.about__me__geninfo {
-  margin-left: 5%;
-  margin-right: 5%;
+.about-geninfo {
+  margin: 0 5%;
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 5rem;
 }
 
-/* Container for entire section */
-.cards_overview {
-  display: grid;
-  /* grid-template-rows: 5fr 6fr; */
-  margin-left: 2.5%;
-  margin-right: 5%;
-  gap: 3rem;
-  margin-bottom: 5%;
-}
-
-/* Container for cards that hold info about school, position, and projects */
-.info_cards {
-  /* margin-bottom: 5%; */
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-}
-
-/* Card that holds actual info */
-.card {
-  display: block;
-  position: relative;
-  background: var(--color-bg-variant);
-  margin: 0% 0% 5% 5%;
-  gap: 3rem;
-  padding: 1rem 3rem;
-  border-radius: 3rem;
-  border: 1px solid transparent;
-  transition: var(--transition);
-}
-
-.card:hover {
-  border-color: var(--color-primary-variant);
-  background: transparent;
-  transition: var(--transition);
-}
-
-.card>div:hover {
-  border-color: var(--color-primary-variant);
-  background: transparent;
-}
-
-.card>h2 {
-  text-align: center;
-  padding: 0.1rem;
-  color: var(--color-bg-primary);
-  font-size: 2rem;
-}
-
-.card h3 {
-  background: transparent;
-  padding: 0.1rem;
-  display: flex;
-  color: var(--color-bg-primary);
-  font-size: 1.2rem;
-}
-
-.card h3:hover {
-  color: white;
-}
-
-.content_cards {
-  margin-top: 1.5rem;
-  display: grid;
-  grid-template-columns: 1fr 3fr;
-  grid-template-rows: 1fr;
-  justify-content: left;
-  text-align: center;
-  vertical-align: middle;
-}
-
-.text-light.center_text {
-  margin-left: 5%;
-}
-
-.logo.center_text {
-  justify-content: left;
-  text-align: left;
-}
-
-.logo {
-  margin-top: -10%;
-}
-
-.working_on {
+.about-working-on {
   border-bottom: 10px solid white;
   margin-bottom: 1rem;
 }
 
-.working_on_list {
-  /* margin-top: 1rem; */
+.about-working-on-list {
   display: list-item;
   list-style-position: outside;
   margin-left: 2rem;
   font-size: 2rem;
 }
 
-.main_list_item {
+.about-main-list-item {
   margin-bottom: 1rem;
 }
 
+.about-info-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.about-card {
+  position: relative;
+  margin: 0 0 5% 5%;
+  padding: 1rem 3rem;
+  border-radius: 3rem;
+}
+
+.about-card > h2 {
+  text-align: center;
+  padding: 0.1rem;
+  color: var(--color-bg-primary);
+  font-size: 2rem;
+}
+
+.about-card h3 {
+  display: flex;
+  padding: 0.1rem;
+  background: transparent;
+  color: var(--color-bg-primary);
+  font-size: 1.2rem;
+}
+
+.about-card h3:hover {
+  color: white;
+}
+
+.about-card-content {
+  margin-top: 1.5rem;
+  display: grid;
+  grid-template-columns: 1fr 3fr;
+  justify-content: left;
+  text-align: center;
+}
+
+.about-card-logo {
+  margin-top: -10%;
+  justify-content: left;
+  text-align: left;
+}
+
+.about-card-text {
+  margin-left: 5%;
+}
 
 /* Medium Devices */
 @media screen and (max-width: 1024px) {
-  .languages {
-    grid-template-columns: 1fr;
+  .about-info-cards {
+    align-items: center;
   }
 
-  .languages>div {
-    width: 80%;
-    padding: 2rem;
-    margin: 0 auto;
-  }
-}
-
-@media screen and (max-width: 1024px) {
-  .content_cards {
+  .about-card-content {
     grid-template-columns: 1fr;
     justify-content: center;
     text-align: left;
-    vertical-align: middle;
   }
 
-  .logo.center_text {
+  .about-card-logo {
     justify-content: center;
-  }
-
-  .info_cards {
-    align-items: center;
   }
 }
 
 /* Small Devices */
 @media screen and (max-width: 800px) {
-  .cards_overview {
+  .about-overview {
     grid-template-columns: 1fr;
   }
 
-  .about__me__geninfo {
+  .about-geninfo {
     display: flex;
     flex-direction: column;
     gap: 100px;
   }
 
-  .about_me_line_item {
+  .about-line-item {
     display: flex;
   }
 
-  .content_cards {
-    grid-template-columns: 1fr;
-    justify-content: center;
-    text-align: left;
-    vertical-align: middle;
-  }
-
-  .info_cards {
+  .about-info-cards {
     display: flex;
     flex-direction: column;
   }
 
-  .card {
-    margin: 0% 5% 5% 5%;
+  .about-card {
+    margin: 0 5% 5%;
     height: fit-content;
   }
 
-  .card>h2 {
+  .about-card > h2 {
     font-size: 1.5rem;
   }
 
-  .logo {
-    margin-top: 0%;
+  .about-card-logo {
+    margin-top: 0;
+    text-align: center;
+  }
+
+  .about-card-text {
+    padding-top: 2rem;
   }
 }

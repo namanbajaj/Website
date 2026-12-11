@@ -15,13 +15,13 @@ const iconSize = 25;
 const All = () => {
   return (
     <div>
-      <div className='portfolio__container'>
+      <div className='portfolio-grid'>
         {
           data.map(({ id, image, icons, title, github, text, demo, links }) => {
-            const demobutton = <a className="btn portfolio_btns" id='demo_button'> <RiVideoLine size={iconSize} /> </a>;
+            const demobutton = <a className="btn portfolio-btn"> <RiVideoLine size={iconSize} /> </a>;
             return (
-              <article key={id} className='portfolio__item'>
-                <div className="portfolio__item-image">
+              <article key={id} className='surface-card portfolio-item'>
+                <div className="portfolio-item-image">
                   <Popup
                     trigger={<a href="#!"><img src={image} alt={title} /></a>}
                     modal
@@ -32,17 +32,17 @@ const All = () => {
                       // @ts-ignore - issue with reactjs-popup library
                       close => (
                         <div>
-                          <div className='popup_background' onClick={
+                          <div className='popup-backdrop' onClick={
                             () => {
                               close()
                             }
                           }></div>
-                          <div className="pop_up_window animate__animated animate__zoomIn">
-                            <div className="pop_up_header"> {title} </div>
-                            <div className="pop_up_content">
+                          <div className="popup-window animate__animated animate__zoomIn">
+                            <div className="popup-header"> {title} </div>
+                            <div className="popup-body">
                               {<img src={image} alt={title} />}
                             </div>
-                            <div className="pop_up_actions">
+                            <div className="popup-actions">
                               <a
                                 className="btn"
                                 onClick={() => {
@@ -58,28 +58,28 @@ const All = () => {
                   </Popup>
                 </div>
                 <div>
-                  <h3 className='title_and_languages'>
-                    <div className='portfolio_item_title_text'>{title}</div>
+                  <h3 className='portfolio-title-group'>
+                    <div>{title}</div>
                     {icons}
                   </h3>
                 </div>
-                <div className="portfolio__item-cta">
+                <div className="portfolio-item-cta">
                   <Popup
-                    trigger={<a className="btn portfolio_btns"> <AiOutlineInfoCircle size={iconSize} /> </a>}
+                    trigger={<a className="btn portfolio-btn"> <AiOutlineInfoCircle size={iconSize} /> </a>}
                     modal
                   >
                     {
                       // @ts-ignore - issue with reactjs-popup library
                       close => (
                         <div>
-                          <div className='popup_background' onClick={
+                          <div className='popup-backdrop' onClick={
                             () => {
                               close()
                             }
                           }></div>
-                          <div className="pop_up_window animate__animated animate__zoomIn">
-                            <div className="pop_up_header"> {title} </div>
-                            <div className="pop_up_content">
+                          <div className="popup-window animate__animated animate__zoomIn">
+                            <div className="popup-header"> {title} </div>
+                            <div className="popup-body">
                               <span>
                                 {
                                   text.map((item) => {
@@ -92,7 +92,7 @@ const All = () => {
                                 }
                               </span>
                             </div>
-                            <div className="pop_up_actions">
+                            <div className="popup-actions">
                               <a
                                 className="btn"
                                 onClick={() => {
@@ -109,7 +109,7 @@ const All = () => {
 
                   {github != null ?
                     (
-                      <a href={github} className='btn portfolio_btns' target='_blank'><SiGithub size={iconSize} /></a>
+                      <a href={github} className='btn portfolio-btn' target='_blank'><SiGithub size={iconSize} /></a>
                     ) : null
                   }
 
@@ -121,19 +121,18 @@ const All = () => {
                       {
                         // @ts-ignore - issue with reactjs-popup library
                         close => (
-                          <div className="pop_up_window_video animate__animated animate__zoomIn">
-                            <div className="pop_up_content_video">
+                          <div className="popup-window-video animate__animated animate__zoomIn">
+                            <div className="popup-content-video">
                               <div className='player-wrapper'>
                                 <ReactPlayer
                                   src={demo}
                                   controls={true}
                                   width='100%'
-                                  height='100%'
-                                  className='.react-player'>
+                                  height='100%'>
                                 </ReactPlayer>
                               </div>
                             </div>
-                            <div className="pop_up_actions">
+                            <div className="popup-actions">
                               <a
                                 className="btn"
                                 onClick={() => {
@@ -152,14 +151,14 @@ const All = () => {
                     links.map((link, index) => (
                       (link.value[0] === 'h' &&
                         <a
-                          href={link.value} className='btn old_button' target='_blank'
+                          href={link.value} className='btn portfolio-link-btn' target='_blank'
                           key={index}
                         >
                           {link.icon}
                         </a>)
                       ||
                       (link.value[0] === '/' &&
-                        <Link to={link.value} className='btn old_button' key={index}>
+                        <Link to={link.value} className='btn portfolio-link-btn' key={index}>
                           {link.icon}
                         </Link>
                       )

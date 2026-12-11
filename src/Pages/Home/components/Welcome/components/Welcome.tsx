@@ -110,21 +110,21 @@ export default function Welcome() {
   )
 
   return (
-    <header id='welcome'>
+    <header id='welcome' className='welcome-section'>
       <Particles
-        className='particles'
+        className='welcome-particles'
         init={particlesInit}
         options={options}
       />
 
-      <div className="header_container">
+      <div className="welcome-content">
         <h1>Naman Bajaj</h1>
         <h5>Infrastructure Engineer</h5>
 
         <Links />
         <Socials />
 
-        <div className="me">
+        <div className="welcome-photo">
           <img src={ME} alt="" />
         </div>
       </div>

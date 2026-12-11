@@ -8,7 +8,7 @@ const Contact = () => {
   return (
     <section id='contact'>
       <ScrollAnimation animateIn="animate__animated animate__fadeInLeft" duration={1} animateOnce={true}>
-        <div className="introtext">
+        <div className="section-header">
           <h1>
             Contact Me
           </h1>
@@ -16,15 +16,15 @@ const Contact = () => {
       </ScrollAnimation>
 
       <ScrollAnimation animateIn="animate__animated animate__fadeIn" duration={1} animateOnce={true}>
-        <div className="contact__options">
-          <article className="contact__option">
+        <div className="contact-options">
+          <article className="surface-card contact-option">
             <AiOutlineMail className='contact-icon' />
             <h4>Email</h4>
             <h5>namanbajaj05@gmail.com</h5>
             <a href="mailto:namanbajaj05@gmail.com">Send an email</a>
           </article>
 
-          <article className="contact__option">
+          <article className="surface-card contact-option">
             <AiOutlineMessage className='contact-icon' /><AiOutlinePhone className='contact-icon' />
             <h4>Phone Number</h4>
             <h5>1-201-408-7000</h5>
@@ -32,7 +32,7 @@ const Contact = () => {
             <a href="sms:12014087000">Text</a>
           </article>
 
-          <article className="contact__option">
+          <article className="surface-card contact-option">
             <AiOutlineLinkedin className='contact-icon' />
             <h4>LinkedIn</h4>
             <a href="https://www.linkedin.com/in/namanbajaj" target='_blank' rel='noreferrer'>Connect on LinkedIn</a>

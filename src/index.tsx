@@ -1,6 +1,7 @@
 import { createRoot } from 'react-dom/client';
 import App from './App';
 import './index.css';
+import './Shared/styles/popup.css';
 import React from 'react';
 import { BrowserRouter } from 'react-router-dom';
 

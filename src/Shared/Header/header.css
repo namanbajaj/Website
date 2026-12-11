@@ -1,23 +1,21 @@
-.page_header_container {
+.page-header {
   width: 100%;
   display: flex;
   flex-wrap: wrap;
   gap: 1%;
-  padding-left: 5%;
-  padding-right: 5%;
+  padding: 0 5%;
 }
 
-.header_item {
+.header-item {
   flex: 1;
   padding: 10px;
-  text-align: center;
-
-  background-color: var(--color-bg-variant);
   margin: 10px;
+  text-align: center;
+  background-color: var(--color-bg-variant);
   border-radius: 20px;
 }
 
-.header_link {
+.header-link {
   display: flex;
   flex-direction: column;
   align-items: center;

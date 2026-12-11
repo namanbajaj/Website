@@ -1,74 +1,54 @@
-/* General header style */
-header {
+.welcome-section {
   height: fit-content;
   overflow: hidden;
   position: relative;
   padding: 5rem 0;
 }
 
-/* Container that most of the section, excluding particles */
-.header_container {
+.welcome-content {
   text-align: center;
   position: relative;
 }
 
-.header_container * {
+.welcome-content * {
   justify-content: center;
   align-items: center;
 }
 
-/* Links */
-.links {
+.welcome-links {
   margin-top: 1.5rem;
   display: flex;
   gap: 1.2rem;
 }
 
-/* Socials */
-.socials_grid {
+.welcome-socials-row {
   display: flex;
   flex-direction: row;
 }
 
-.socials {
+.welcome-socials {
   display: flex;
   gap: 1.2rem;
-  margin-top: 1.5rem;
-  margin-bottom: 1.5rem;
+  margin: 1.5rem 0;
 }
 
-.socials::before {
+.welcome-socials::before,
+.welcome-socials::after {
   content: '';
   width: 1px;
   height: 2rem;
   background: var(--color-bg-primary);
 }
 
-.socials::after {
-  content: '';
-  width: 1px;
-  height: 2rem;
-  background: var(--color-bg-primary);
-}
-
-/* Image of myself */
-.me {
+.welcome-photo {
   max-width: 28rem;
-  margin-left: auto;
-  margin-right: auto;
+  margin: 0 auto;
 }
 
-/* Particles effect */
-.particles {
+.welcome-particles {
   position: absolute;
   top: 0;
   left: 0;
   width: 100%;
   height: 100%;
 }
-
-/* Medium Devices */
-@media screen and (max-width: 1024px) {}
-
-/* Small Devices */
-@media screen and (max-width: 600px) {}

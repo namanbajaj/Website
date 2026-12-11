@@ -22,7 +22,7 @@ export const data: CertificationModel[] = [
   {
     id: 16,
     title: 'Azure AZ-900 Certification',
-    company: <img src={AZ900_Cert} alt="" className='cert_image' />,
+    company: <img src={AZ900_Cert} alt="" className='cert-image' />,
     date: 'Jan 2026',
     link: 'https://learn.microsoft.com/api/credentials/share/en-us/namanbajaj/383DB4F03B62704?sharingId=3E3E041F03B16865',
     type: 'certification'
@@ -30,7 +30,7 @@ export const data: CertificationModel[] = [
   {
     id: 14,
     title: 'AWS SAA-C03 Certification',
-    company: <img src={SAAC03_Cert} alt="" className='cert_image' />,
+    company: <img src={SAAC03_Cert} alt="" className='cert-image' />,
     date: 'Aug 2025',
     link: 'https://www.credly.com/badges/ca278fb3-dcdc-4733-ae8d-203f347f7bde/public_url',
     type: 'certification'
@@ -62,7 +62,7 @@ export const data: CertificationModel[] = [
   {
     id: 11,
     title: 'AWS CLF-02 Certification',
-    company: <img src={CLF02_Cert} alt="" className='cert_image' />,
+    company: <img src={CLF02_Cert} alt="" className='cert-image' />,
     date: 'Dec 2024',
     link: 'https://www.credly.com/badges/7b1eefa9-9700-4e4b-b5c4-8344661127e0/public_url',
     type: 'certification'

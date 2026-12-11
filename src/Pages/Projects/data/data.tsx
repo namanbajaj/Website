@@ -22,7 +22,7 @@ export const data: ProjectModel[] = [
     id: 22,
     image: CF,
     title: 'Personal Portfolio Backend V2',
-    icons: <div className='icon_under'>
+    icons: <div className='portfolio-icons'>
       <SiCloudflare size={iconSize} /> &nbsp;&nbsp;  &nbsp;&nbsp;
       <SiTypescript size={iconSize} /> &nbsp;&nbsp;  &nbsp;&nbsp;
     </div>,
@@ -44,7 +44,7 @@ export const data: ProjectModel[] = [
     id: 22,
     image: Deno,
     title: 'Personal Portfolio Backend',
-    icons: <div className='icon_under'>
+    icons: <div className='portfolio-icons'>
       <SiDeno size={iconSize} /> &nbsp;&nbsp;  &nbsp;&nbsp;
       <SiTypescript size={iconSize} /> &nbsp;&nbsp;  &nbsp;&nbsp;
     </div>,
@@ -65,7 +65,7 @@ export const data: ProjectModel[] = [
     id: 21,
     image: kp,
     title: 'Personal Portfolio',
-    icons: <div className='icon_under'>
+    icons: <div className='portfolio-icons'>
       <SiReact size={iconSize} /> &nbsp;&nbsp;  &nbsp;&nbsp;
       <SiHtml5 size={iconSize} /> &nbsp;&nbsp;  &nbsp;&nbsp;
       <SiCss3 size={iconSize} /> &nbsp;&nbsp;  &nbsp;&nbsp;
@@ -92,7 +92,7 @@ export const data: ProjectModel[] = [
     id: 11,
     image: SwiftStrokesPhoto,
     title: 'SwiftStrokes',
-    icons: <div className='icon_under'>
+    icons: <div className='portfolio-icons'>
       <SiKotlin size={iconSize} /> &nbsp;&nbsp;  &nbsp;&nbsp;
       <SiAndroid size={iconSize} /> &nbsp;&nbsp; &nbsp;&nbsp;
       <SiAndroidstudio size={iconSize} /> &nbsp;&nbsp;  &nbsp;&nbsp;
@@ -121,7 +121,7 @@ export const data: ProjectModel[] = [
     id: 9,
     image: CurrencyConverterPhoto,
     title: 'Currency Converter',
-    icons: <div className='icon_under'>
+    icons: <div className='portfolio-icons'>
       <SiCsharp size={iconSize} /> &nbsp;&nbsp;  &nbsp;&nbsp;
       <Icons name='wpf' size={iconSize} /> &nbsp;&nbsp;  &nbsp;&nbsp;
       <SiJson size={iconSize} /> &nbsp;&nbsp; &nbsp;&nbsp;
@@ -151,7 +151,7 @@ export const data: ProjectModel[] = [
     image: QuizGamePhoto,
     title: 'Quiz App',
     icons:
-      <div className='icon_under'>
+      <div className='portfolio-icons'>
         <SiKotlin size={iconSize} /> &nbsp;&nbsp;  &nbsp;&nbsp;
         <SiSqlite size={iconSize} /> &nbsp;&nbsp; &nbsp;&nbsp;
         <SiAndroid size={iconSize} /> &nbsp;&nbsp; &nbsp;&nbsp;
@@ -182,7 +182,7 @@ export const data: ProjectModel[] = [
     id: 1,
     image: ReactLogo,
     title: 'Personal Portfolio',
-    icons: <div className='icon_under'>
+    icons: <div className='portfolio-icons'>
       <SiReact size={iconSize} /> &nbsp;&nbsp;  &nbsp;&nbsp;
       <SiHtml5 size={iconSize} /> &nbsp;&nbsp;  &nbsp;&nbsp;
       <SiCss3 size={iconSize} /> &nbsp;&nbsp;  &nbsp;&nbsp;

@@ -22,11 +22,11 @@ const NotFound = () => {
 
   return (
     <>
-      <div className="notfound_container">
-        <div className="notfound_content" style={{ transform: `translate(${position.x}px, ${position.y}px)` }}>
-          <h1 className="notfound_title">Oops!</h1>
-          <div className="notfound_404">404</div>
-          <Link to="/" className="notfound_btn">Take Me Home</Link>
+      <div className="notfound-container">
+        <div className="notfound-content" style={{ transform: `translate(${position.x}px, ${position.y}px)` }}>
+          <h1 className="notfound-title">Oops!</h1>
+          <div className="notfound-404">404</div>
+          <Link to="/" className="notfound-btn">Take Me Home</Link>
         </div>
       </div>
       <Footer />
