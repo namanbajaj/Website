@@ -1,11 +1,11 @@
 import React from 'react';
 import { DiMysql, DiSqllite } from 'react-icons/di';
 import { SiMicrosoftsqlserver, SiPostgresql } from 'react-icons/si'
-import Icons from '../../../Shared/Icons/Icons';
-import { iconSize, LanguageModel } from '../model/LanguageModels';
+import Icons from 'components/Icons';
+import { TOOL_ICON_SIZE as iconSize, ToolItem } from 'types/tool';
 import { FaAws } from 'react-icons/fa';
 
-export const database: LanguageModel[] = [
+export const database: ToolItem[] = [
   {
     id: 1,
     icon: <DiMysql size={iconSize} />,

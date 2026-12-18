@@ -1,8 +1,8 @@
 import React from 'react';
 import { SiNodedotjs, SiSpringboot, SiFlask, SiFastapi, SiDeno } from 'react-icons/si'
-import { iconSize, LanguageModel } from '../model/LanguageModels';
+import { TOOL_ICON_SIZE as iconSize, ToolItem } from 'types/tool';
 
-export const backend: LanguageModel[] = [
+export const backend: ToolItem[] = [
   {
     id: 1,
     icon: <SiNodedotjs size={iconSize} />,

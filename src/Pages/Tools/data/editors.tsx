@@ -1,9 +1,9 @@
 import React from 'react';
 import { DiVisualstudio, DiEclipse } from 'react-icons/di';
 import { SiVisualstudiocode, SiAndroidstudio, SiIntellijidea } from 'react-icons/si'
-import { iconSize, LanguageModel } from '../model/LanguageModels';
+import { TOOL_ICON_SIZE as iconSize, ToolItem } from 'types/tool';
 
-export const editors: LanguageModel[] = [
+export const editors: ToolItem[] = [
     {
         id: 2,
         icon: <SiVisualstudiocode size={iconSize} />,

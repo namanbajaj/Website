@@ -1,10 +1,10 @@
 import React from 'react';
 import { DiHtml5, DiCss3, DiReact, DiAngularSimple } from 'react-icons/di';
 import { SiStreamlit, SiSalesforce } from 'react-icons/si'
-import Icons from '../../../Shared/Icons/Icons';
-import { iconSize, LanguageModel } from '../model/LanguageModels';
+import Icons from 'components/Icons';
+import { TOOL_ICON_SIZE as iconSize, ToolItem } from 'types/tool';
 
-export const frontend: LanguageModel[] = [
+export const frontend: ToolItem[] = [
   {
     id: 1,
     icon: <DiReact size={iconSize} />,

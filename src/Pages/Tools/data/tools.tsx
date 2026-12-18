@@ -1,11 +1,11 @@
 import React from 'react';
 import { DiGit, DiLinux, DiTerminal } from 'react-icons/di';
 import { SiApachetomcat, SiCloudflare, SiGradle, SiJenkins, SiMicrosoftazure, SiPostman, SiSelenium } from 'react-icons/si'
-import Icons from '../../../Shared/Icons/Icons';
+import Icons from 'components/Icons';
 import { FaAws, FaChrome, FaDocker, FaSalesforce } from 'react-icons/fa6';
-import { iconSize, LanguageModel } from '../model/LanguageModels';
+import { TOOL_ICON_SIZE as iconSize, ToolItem } from 'types/tool';
 
-export const tools: LanguageModel[] = [
+export const tools: ToolItem[] = [
   {
     id: 1,
     icon: <FaAws size={iconSize} />,

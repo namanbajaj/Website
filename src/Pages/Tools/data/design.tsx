@@ -1,9 +1,9 @@
 import React from 'react';
 import { SiAdobeillustrator, SiAdobephotoshop, SiBlender, SiGimp, SiInkscape } from 'react-icons/si'
 import { TbBrandOffice } from 'react-icons/tb';
-import { iconSize, LanguageModel } from '../model/LanguageModels';
+import { TOOL_ICON_SIZE as iconSize, ToolItem } from 'types/tool';
 
-export const design: LanguageModel[] = [
+export const design: ToolItem[] = [
     {
         id: 1,
         icon: <SiAdobeillustrator size={iconSize} />,

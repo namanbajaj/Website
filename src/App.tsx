@@ -1,44 +1,45 @@
 import React, { useEffect } from 'react';
 import { Route, Routes, useLocation, useNavigate } from 'react-router-dom';
 
-import Home from './Pages/Home/Home';
-import NotFound from './Pages/NotFound/NotFound';
-import Snake from './Pages/Snake/Snake';
-import Games from './Pages/Games/Games';
-import OMSCS from './Pages/OMSCS/OMSCS';
-import Portfolio from './Pages/Projects/components/Portfolio';
-import Languages from './Pages/Tools/components/Languages';
-import RUPortfolio from './Pages/RUCSProjects/components/Portfolio';
+import HomePage from 'pages/home/HomePage';
+import NotFoundPage from 'pages/not-found/NotFoundPage';
+import SnakePage from 'pages/snake/SnakePage';
+import GamesPage from 'pages/games/GamesPage';
+import OmscsPage from 'pages/omscs/OmscsPage';
+import ProjectsPage from 'pages/projects/ProjectsPage';
+import ToolsPage from 'pages/tools/ToolsPage';
+import RuProjectsPage from 'pages/ru-projects/RuProjectsPage';
 
 export default function App() {
   const navigate = useNavigate();
   const location = useLocation();
+
   useEffect(() => {
     const redirectPath = sessionStorage.getItem('redirect');
     if (redirectPath && redirectPath !== location.pathname) {
       sessionStorage.removeItem('redirect');
       navigate(redirectPath, { replace: true });
     }
-    var url = 'https://api.namanbajaj.com/'
-    fetch(url).then(response => response.json()).then(
-      data => {
-        if(data.message && data.message === "Server running") {
-          console.log("Connected to backend");
+
+    fetch('https://api.namanbajaj.com/')
+      .then((response) => response.json())
+      .then((data) => {
+        if (data.message && data.message === 'Server running') {
+          console.log('Connected to backend');
         }
-      }
-    )
+      });
   }, [navigate, location]);
 
   return (
     <Routes>
-      <Route path="/" element={<Home />} />
-      <Route path="/games" element={<Games />} />
-      <Route path="/snake" element={<Snake />} />
-      <Route path="/omscs" element={<OMSCS />} />
-      <Route path="/projects" element={<Portfolio />} />
-      <Route path="/tools" element={<Languages />} />
-      <Route path="/ruprojects" element={<RUPortfolio />} />
-      <Route path="*" element={<NotFound />} />
+      <Route path="/" element={<HomePage />} />
+      <Route path="/games" element={<GamesPage />} />
+      <Route path="/snake" element={<SnakePage />} />
+      <Route path="/omscs" element={<OmscsPage />} />
+      <Route path="/projects" element={<ProjectsPage />} />
+      <Route path="/tools" element={<ToolsPage />} />
+      <Route path="/ruprojects" element={<RuProjectsPage />} />
+      <Route path="*" element={<NotFoundPage />} />
     </Routes>
-  )
+  );
 }

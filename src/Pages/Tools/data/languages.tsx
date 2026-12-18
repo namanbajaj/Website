@@ -1,10 +1,10 @@
 import React from "react";
-import { iconSize, LanguageModel } from "../model/LanguageModels";
+import { TOOL_ICON_SIZE as iconSize, ToolItem } from 'types/tool';
 
 import { DiJava, DiJsBadge, DiPython } from "react-icons/di";
 import { SiCplusplus, SiCsharp, SiC, SiKotlin, SiRust, SiTypescript, SiSalesforce } from "react-icons/si";
 
-export const languages: LanguageModel[] = [
+export const languages: ToolItem[] = [
   {
     id: 1,
     icon: <DiJava size={iconSize} />,

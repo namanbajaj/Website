@@ -1,9 +1,9 @@
+import React from 'react';
 import { createRoot } from 'react-dom/client';
+import { BrowserRouter } from 'react-router-dom';
 import App from './App';
 import './index.css';
-import './Shared/styles/popup.css';
-import React from 'react';
-import { BrowserRouter } from 'react-router-dom';
+import './styles/popup.css';
 
 const container = document.getElementById('root')!;
 const root = createRoot(container);
